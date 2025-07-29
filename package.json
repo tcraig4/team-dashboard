@@ -28,7 +28,7 @@
   "dependencies": {
     "babel-plugin-styled-components": "^1.13.3",
     "dotenv-webpack": "^2.0.0",
-    "isomorphic-unfetch": "^3.1.0",
+    "isomorphic-unfetch": "^4.0.2",
     "js-base64": "^3.7.2",
     "next": "^9.2.2",
     "polished": "^3.6.7",
